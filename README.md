@@ -3,8 +3,9 @@
 <p align="center">一只戴蓝围巾的小白狐，陪你专注，也陪你歇一会儿。</p>
 
 <p align="center">
-  <a href="https://github.com/shanbing2001/xiaobing-desktop-pet/releases/download/v10.6.1/Xiaobing-10.6.1-Windows.zip"><strong>下载 Windows 免安装版</strong></a>
-  · <a href="https://github.com/shanbing2001/xiaobing-desktop-pet/releases/latest">版本与升级</a>
+  <a href="https://github.com/shanbing2001/xiaobing-desktop-pet/releases/download/v10.6.2/Xiaobing-10.6.2-Windows.zip"><strong>下载 Windows 免安装版</strong></a>
+  · <a href="https://github.com/shanbing2001/xiaobing-desktop-pet/releases/download/v10.6.2/Xiaobing-10.6.2-Upgrade.exe">旧版离线升级</a>
+  · <a href="https://github.com/shanbing2001/xiaobing-desktop-pet/releases/latest">更新说明</a>
   · <a href="https://github.com/shanbing2001/xiaobing-desktop-pet/issues">反馈问题</a>
 </p>
 
@@ -12,11 +13,13 @@
 
 写论文或敲代码时，右键点小冰，给自己留一段安静的时间。休息时，摸摸它的头，去甜点厨房烤一盘饼干，或者看看信箱里有没有小冰写给你的信。
 
-**Windows · .NET Framework 4.8 · v10.6.1**　日常互动、专注计时、换装和小游戏都可以离线使用，无需配置 AI。
+**Windows · .NET Framework 4.8 · v10.6.2**　日常互动、专注计时、换装和小游戏都可以离线使用，无需配置 AI。
+
+> **已在使用 10.6.1 或更早版本？** 旧版检查的是原更新地址。请先按下方[升级指南](#已有小冰如何升级)操作一次，之后就能从托盘检查这个仓库的新版本。
 
 ## 第一次见面
 
-1. 下载 [Xiaobing-10.6.1-Windows.zip](https://github.com/shanbing2001/xiaobing-desktop-pet/releases/download/v10.6.1/Xiaobing-10.6.1-Windows.zip)（约 61.4 MiB）。GitHub 自动生成的「Source code」压缩包只包含本页文档和截图。
+1. 下载 [Xiaobing-10.6.2-Windows.zip](https://github.com/shanbing2001/xiaobing-desktop-pet/releases/download/v10.6.2/Xiaobing-10.6.2-Windows.zip)（约 61.45 MiB）。GitHub 自动生成的「Source code」压缩包只包含介绍、许可、校验清单和截图。
 2. 将整个 ZIP 解压到可写入的独立文件夹，双击 **小冰桌宠.exe**。同目录的「使用说明.html」可以离线阅读。
 3. 右键点小冰打开菜单。找不到它时，展开任务栏右下角的托盘，单击小冰图标。
 
@@ -37,17 +40,34 @@
 
 截图使用演示存档。想看清小冰挥爪的过程，可以打开 **陪伴中心 → 动作 → 动作工作室**，把速度调到 0.25 倍，拖动时间轴，或按左右方向键逐帧看。
 
-## 已经养了一只小冰？
+## 已有小冰如何升级
 
-先从托盘进入 **存档与备份 → 立即备份**，保存想保留的聊天内容，等专注结束后退出旧版。原版 10.5.0 至 10.5.3 和 10.6.0 可使用 [离线升级包](https://github.com/shanbing2001/xiaobing-desktop-pet/releases/download/v10.6.1/Xiaobing-10.6.1-Upgrade.exe)。核对旧程序路径，确认升级后从原入口启动。其他版本请先保留原目录，避免直接覆盖。
+**从 10.5.0 至 10.5.3、10.6.0 或 10.6.1 升级**
 
-- **迁移进度**　退出后连同「小冰的记忆」和「本机设置」一起备份。换到另一台电脑或另一个 Windows 账户后，加密配置可能需要重新填写。
-- **检查更新**　10.6.1 的自动检查默认开启，连接原有的 GitHub 更新地址，在托盘中可以关闭。当前请以[本仓库的发布页](https://github.com/shanbing2001/xiaobing-desktop-pet/releases)为准。
-- **核对文件**　此版本未使用 Windows 代码签名。可在下载目录运行以下 PowerShell 命令，将结果与 [SHA-256 清单](checksums/v10.6.1.txt) 对照。文件名对应的完整校验值应一致。
+1. 从托盘进入「存档与备份」，点「立即备份」。保存想保留的对话，完成专注后退出旧版。
+2. 下载 [离线升级包（约 3.13 MiB）](https://github.com/shanbing2001/xiaobing-desktop-pet/releases/download/v10.6.2/Xiaobing-10.6.2-Upgrade.exe)，核对原程序路径，再点「确认升级」。只支持上面列出的原版程序。
+3. 从原入口启动，右键托盘图标，选择「检查更新」。升级会备份旧主程序，保留原文件名、存档、设置与自启选项。
+
+**从 10.6.2 开始**
+
+<p align="center"><img src="screenshots/update.png" width="454" alt="小冰更新窗口显示本机版本、关联的 GitHub 仓库和检查结果"></p>
+
+- **检查版本**　从本仓库的[最新正式版](https://github.com/shanbing2001/xiaobing-desktop-pet/releases/latest)读取签名清单。自动检查默认开启，每 6 小时一次，可以在托盘里关闭。手动检查随时可用。
+- **下载与重启**　发现更新时会显示版本、改动与下载量，确认后才下载。可随时取消下载。新版会校验文件后再备份、替换和重启。重启会结束当前聊天并清除临时连接。
+- **网络中断**　可以稍后重试，或点「查看发布页」获取离线升级包。若手动下载，只需选择适合自己的 ZIP 或升级 EXE。`channel.xbu` 和 `patch.xbd` 由程序处理。
+
+迁移时先退出，连同「小冰的记忆」和「本机设置」一起备份。换到另一台电脑或另一个 Windows 账户后，加密配置可能需要重新填写。
+
+<details>
+<summary>如何核对下载文件？</summary>
+
+内置更新使用项目签名清单和 SHA-256 校验。手动下载的程序未使用 Windows 代码签名。可在下载目录运行以下 PowerShell 命令，将结果与 [SHA-256 清单](checksums/v10.6.2.txt) 中同名文件的完整校验值对照。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Xiaobing-10.6.1-Windows.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Xiaobing-10.6.2-Windows.zip
 ```
+
+</details>
 
 ## 可选的 AI 聊天
 
