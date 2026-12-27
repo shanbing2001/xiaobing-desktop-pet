@@ -1,0 +1,5 @@
+[assembly: System.Reflection.AssemblyTitle("小冰桌宠 10.6.2 · 离线升级助手")]
+[assembly: System.Reflection.AssemblyDescription("小冰桌宠离线升级助手 · 支持版本见升级界面")]
+[assembly: System.Reflection.AssemblyProduct("小冰桌宠")]
+[assembly: System.Reflection.AssemblyFileVersion("10.6.2.0")]
+[assembly: System.Reflection.AssemblyVersion("10.6.2.0")]

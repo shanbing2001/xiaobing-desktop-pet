@@ -1,0 +1,196 @@
+<Border xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="662" Height="540" CornerRadius="23" BorderThickness="1" BorderBrush="#ACC8DB" Background="#F7FBFC"
+    Padding="20,0" TextElement.FontFamily="Microsoft YaHei UI" TextElement.FontSize="13"
+    TextElement.Foreground="#193D56" TextOptions.TextRenderingMode="Grayscale" SnapsToDevicePixels="True">
+    <Border.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="14,8,14,9"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="#275069"/>
+            <Setter Property="Background" Value="#E7F0F6"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Box" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="1.5" Padding="{TemplateBinding Padding}" CornerRadius="11">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Box" Property="BorderBrush" Value="#57ACAB"/></Trigger>
+                            <Trigger Property="IsPressed" Value="True"><Setter TargetName="Box" Property="Opacity" Value="0.76"/></Trigger>
+                            <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Box" Property="Opacity" Value="0.48"/></Trigger>
+                            <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Box" Property="BorderBrush" Value="#2C7F91"/></Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="Main" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+            <Setter Property="Foreground" Value="White"/><Setter Property="Background" Value="#136F68"/>
+        </Style>
+        <Style TargetType="CheckBox">
+            <Setter Property="Cursor" Value="Hand"/><Setter Property="Foreground" Value="#1E485E"/>
+            <Setter Property="Padding" Value="6,0,0,1"/><Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="14"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Foreground" Value="#153B55"/><Setter Property="Padding" Value="9,5"/>
+            <Setter Property="BorderBrush" Value="#B4CDD9"/><Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Height" Value="35"/>
+        </Style>
+        <Style TargetType="ComboBox">
+            <Setter Property="Foreground" Value="#163950"/><Setter Property="Padding" Value="9,4"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="Height" Value="35"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+        <Style TargetType="Image"><Setter Property="RenderOptions.BitmapScalingMode" Value="HighQuality"/></Style>
+        <Style x:Key="Small" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#536F82"/><Setter Property="FontSize" Value="12"/>
+            <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="LineHeight" Value="20"/>
+        </Style>
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background" Value="White"/><Setter Property="CornerRadius" Value="16"/>
+            <Setter Property="Padding" Value="18,15"/><Setter Property="BorderThickness" Value="1"/><Setter Property="BorderBrush" Value="#D9E8EC"/>
+        </Style>
+    </Border.Resources>
+    <Grid>
+        <Grid.RowDefinitions><RowDefinition Height="76"/><RowDefinition Height="46"/><RowDefinition/><RowDefinition Height="72"/></Grid.RowDefinitions>
+        <Grid x:Name="Handle" Background="Transparent">
+            <Image x:Name="Avatar" Width="55" Height="60" HorizontalAlignment="Left"/>
+            <StackPanel HorizontalAlignment="Left" Margin="65,0,0,0" VerticalAlignment="Center">
+                <TextBlock Text="贴心设置" FontSize="21" FontWeight="Bold"/>
+                <TextBlock x:Name="Intro" Text="小冰 10.6.1" Style="{StaticResource Small}" Margin="0,1,0,0"/>
+            </StackPanel>
+            <Button x:Name="Exit" Content="×" Padding="0,0,0,3" FontSize="21" HorizontalAlignment="Right" Height="34" Width="34"
+                ToolTip="关闭，不保存本次修改" AutomationProperties.Name="关闭设置"/>
+        </Grid>
+        <Border Grid.Row="1" Background="#E6F0F3" CornerRadius="14" Padding="4">
+            <UniformGrid Columns="4" Rows="1">
+                <Button x:Name="Tab0" Content="显示与操作"/>
+                <Button x:Name="Tab1" Content="应用规则"/>
+                <Button x:Name="Tab2" Content="定时勿扰"/>
+                <Button x:Name="Tab3" Content="存档备份"/>
+            </UniformGrid>
+        </Border>
+        <Grid Grid.Row="2" Margin="0,14,0,0">
+            <Grid x:Name="Page0">
+                <Grid.ColumnDefinitions><ColumnDefinition Width="211"/><ColumnDefinition Width="14"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                <Border Background="#DDF2F4" CornerRadius="16">
+                    <Grid>
+                        <Grid.Clip><RectangleGeometry Rect="0,0,211,330" RadiusX="16" RadiusY="16"/></Grid.Clip>
+                        <Image x:Name="Landscape" Stretch="UniformToFill"/>
+                        <Border Background="#34133957"/>
+                        <Border Background="#EFFFFFFF" CornerRadius="10" Padding="10,5" Margin="13,13,0,0" HorizontalAlignment="Left" VerticalAlignment="Top">
+                            <TextBlock Text="效果预览" FontSize="12" Foreground="#24566A"/>
+                        </Border>
+                        <Ellipse Fill="#40354F79" Height="18" Width="115" VerticalAlignment="Top" Margin="0,216,0,0"/>
+                        <Image x:Name="Fox" Width="166" Height="180" VerticalAlignment="Top" Margin="0,53,0,0"/>
+                        <Border Background="#EAF9FCFF" VerticalAlignment="Bottom" Padding="13,12,13,15" CornerRadius="0,0,16,16">
+                            <TextBlock x:Name="PreviewNote" Style="{StaticResource Small}" TextAlignment="Center"/>
+                        </Border>
+                    </Grid>
+                </Border>
+                <Border Grid.Column="2" Style="{StaticResource Card}">
+                    <StackPanel>
+                        <Grid>
+                            <TextBlock Text="小冰的不透明度" FontSize="15" FontWeight="Bold"/>
+                            <TextBlock x:Name="Percent" FontWeight="Bold" FontSize="16" HorizontalAlignment="Right" Foreground="#137069"/>
+                        </Grid>
+                        <Slider x:Name="Amount" Minimum="30" Maximum="100" TickFrequency="5" IsSnapToTickEnabled="True" Margin="0,8,0,13" Cursor="Hand"/>
+                        <CheckBox x:Name="Fade" Content="鼠标靠近时智能淡化"/>
+                        <TextBlock Style="{StaticResource Small}" Margin="24,3,0,10" Text="移开鼠标后恢复，摸头时也能看清表情。"/>
+                        <CheckBox x:Name="Lock" Content="锁定位置"/>
+                        <TextBlock Style="{StaticResource Small}" Margin="24,3,0,10" Text="停止拖动、散步和避让，保留原地互动。"/>
+                        <Border Height="1" Background="#E0EBEF" Margin="0,3,0,13"/>
+                        <Grid>
+                            <TextBlock Text="按住临时穿透" VerticalAlignment="Center"/>
+                            <ComboBox x:Name="Keys" Width="227" HorizontalAlignment="Right" AutomationProperties.Name="临时穿透组合键"/>
+                        </Grid>
+                        <Grid Margin="0,12,0,0">
+                            <TextBlock Text="所在屏幕" VerticalAlignment="Center"/>
+                            <ComboBox x:Name="Screens" Width="227" HorizontalAlignment="Right" AutomationProperties.Name="选择显示器"/>
+                        </Grid>
+                        <TextBlock Text="小冰会记住在每块屏幕上的落脚点。" Style="{StaticResource Small}" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+            <Border x:Name="Page1" Style="{StaticResource Card}" Visibility="Collapsed">
+                <Grid>
+                    <Grid.RowDefinitions><RowDefinition Height="28"/><RowDefinition Height="34"/><RowDefinition Height="42"/><RowDefinition/><RowDefinition Height="40"/></Grid.RowDefinitions>
+                    <TextBlock Text="使用这些应用时" FontWeight="Bold" FontSize="16"/>
+                    <TextBlock Grid.Row="1" Text="按前台程序名匹配。可指定编程、阅读陪伴或隐藏方式，优先于自动判断。" Style="{StaticResource Small}"/>
+                    <Grid Grid.Row="2">
+                        <TextBox x:Name="AppName" Width="195" MaxLength="245" HorizontalAlignment="Left" ToolTip="例如 Code.exe" AutomationProperties.Name="程序名"/>
+                        <TextBlock x:Name="Placeholder" Text="例如 Code.exe" IsHitTestVisible="False" VerticalAlignment="Center" Margin="11,0" Foreground="#748F9E"/>
+                        <Button x:Name="Pick" Content="选择程序" HorizontalAlignment="Left" Margin="203,0,0,0" Padding="10,7"/>
+                        <ComboBox x:Name="Rule" HorizontalAlignment="Left" Margin="295,0,0,0" Width="141" AutomationProperties.Name="匹配应用时的动作"/>
+                        <Button x:Name="Add" Content="添加或更新" Style="{StaticResource Main}" HorizontalAlignment="Right" Width="135" Padding="8,7"/>
+                    </Grid>
+                    <Grid Grid.Row="3" Margin="0,11,0,10">
+                        <Border Background="#F3F8FA" CornerRadius="10"/>
+                        <TextBlock x:Name="NoRules" HorizontalAlignment="Center" VerticalAlignment="Center" Text="还没有专属规则，所有应用都跟随默认设置。" Foreground="#586F82"/>
+                        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                            <StackPanel x:Name="Rules" Margin="6,3"/>
+                        </ScrollViewer>
+                    </Grid>
+                    <TextBlock Grid.Row="4" Style="{StaticResource Small}" Text="「保持显示」可覆盖全屏自动隐藏。手动隐藏和定时勿扰优先。只保存你添加的程序名，不记录使用历史或窗口内容。"/>
+                </Grid>
+            </Border>
+            <Border x:Name="Page2" Style="{StaticResource Card}" Visibility="Collapsed">
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="348"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                    <StackPanel Margin="3,8,0,0">
+                        <CheckBox x:Name="Schedule" FontSize="16" FontWeight="Bold" Content="开启定时勿扰"/>
+                        <TextBlock Text="按电脑本地时间，自动隐藏小冰和陪伴窗口。" Style="{StaticResource Small}" Margin="0,7,0,17"/>
+                        <Grid>
+                            <StackPanel HorizontalAlignment="Left">
+                                <TextBlock Text="开始时间" Style="{StaticResource Small}" Margin="0,0,0,4"/>
+                                <TextBox x:Name="From" AutomationProperties.Name="开始时间" Width="132" FontSize="18" MaxLength="5" TextAlignment="Center"/>
+                            </StackPanel>
+                            <TextBlock Text="至" HorizontalAlignment="Left" Margin="147,20,0,0" VerticalAlignment="Center"/>
+                            <StackPanel HorizontalAlignment="Left" Margin="177,0,0,0">
+                                <TextBlock Text="结束时间" Style="{StaticResource Small}" Margin="0,0,0,4"/>
+                                <TextBox x:Name="To" AutomationProperties.Name="结束时间" Width="132" FontSize="18" MaxLength="5" TextAlignment="Center"/>
+                            </StackPanel>
+                        </Grid>
+                        <CheckBox x:Name="Weekdays" Content="只在周一至周五开始" Margin="0,18,0,13"/>
+                        <TextBlock Text="跨夜时按开始日计算。单击托盘里的小冰可提前结束本次勿扰。计时提醒会等小冰回来再显示。" Style="{StaticResource Small}" Width="315" HorizontalAlignment="Left"/>
+                    </StackPanel>
+                    <Border Grid.Column="1" Background="#EDF1FC" CornerRadius="14">
+                        <StackPanel VerticalAlignment="Center">
+                            <Image x:Name="Nap" Width="149" Height="158"/>
+                            <TextBlock x:Name="TimePreview" TextAlignment="Center" FontWeight="Bold" FontSize="14" Margin="0,13,0,0"/>
+                            <TextBlock x:Name="TimeDetail" Style="{StaticResource Small}" Margin="0,5,0,0" TextAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Border>
+            <Border x:Name="Page3" Style="{StaticResource Card}" Visibility="Collapsed">
+                <Grid>
+                    <Grid.RowDefinitions><RowDefinition Height="41"/><RowDefinition Height="51"/><RowDefinition/><RowDefinition Height="55"/></Grid.RowDefinitions>
+                    <TextBlock Text="本地存档" FontWeight="Bold" FontSize="16" VerticalAlignment="Center"/>
+                    <Button x:Name="Backup" Content="立即备份" HorizontalAlignment="Right" Style="{StaticResource Main}"/>
+                    <TextBlock Grid.Row="1" Text="开启小冰的日子会自动备份。保留最近 14 份每日备份、5 份恢复前备份和全部手动备份。恢复时只替换进度和设置，相册里的照片保持原样。" Style="{StaticResource Small}" Margin="0,6,0,0"/>
+                    <ListBox x:Name="Copies" Grid.Row="2" BorderThickness="0" Background="#F1F7F9" Padding="6,3"
+                       ScrollViewer.HorizontalScrollBarVisibility="Disabled" HorizontalContentAlignment="Stretch" AutomationProperties.Name="选择备份"/>
+                    <Grid Grid.Row="3">
+                        <TextBlock x:Name="Warning" Style="{StaticResource Small}" Width="417" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+                        <Button x:Name="Restore" Content="恢复选中备份" Background="#FBEADF" Foreground="#894528" HorizontalAlignment="Right"/>
+                    </Grid>
+                </Grid>
+            </Border>
+        </Grid>
+        <Grid Grid.Row="3">
+            <TextBlock x:Name="Notice" Style="{StaticResource Small}" VerticalAlignment="Center" Width="392" HorizontalAlignment="Left"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="Cancel" Content="取消" Margin="0,0,9,0" Width="80"/>
+                <Button x:Name="Save" Content="保存设置" Style="{StaticResource Main}" Width="114"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Border>

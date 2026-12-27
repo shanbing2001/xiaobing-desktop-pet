@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小冰桌宠 · 使用说明</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.78 "Microsoft YaHei UI","PingFang SC",sans-serif;color:#334f65;background:#f3f7fb}
+main{max-width:1060px;margin:38px auto;padding:0 25px}h1,h2,h3,b,strong{color:#143957}h1{font-size:clamp(29px,4.6vw,44px);letter-spacing:.005em;margin:6px 0 15px;line-height:1.35}
+h2{font-size:24px;line-height:1.5;margin:0 0 14px}h3{font-size:17px;line-height:1.52;margin:0 0 5px}
+p{margin:6px 0 15px}p:last-child{margin-bottom:0}a{color:#145993;text-underline-offset:4px}
+section,header{padding:clamp(19px,3vw,36px);border:1px solid #d8e6f1;border-radius:23px;background:white;margin-bottom:21px}
+header{background:linear-gradient(112deg,#e4f1ff,#f0fbf9);display:flex;align-items:center;gap:25px}
+header img{width:112px;height:112px;flex:none}header p{max-width:44em;margin:0}small{font-size:14px;color:#48677e}
+nav{display:flex;gap:15px 25px;flex-wrap:wrap;padding:0 4px 21px}nav a{text-decoration:none;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pair{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center}
+figure{margin:0;text-align:center}figure img{display:block;width:100%;max-width:840px;margin:auto;height:auto;border-radius:16px;background:#edf5fa}
+figcaption{font-size:13px;margin-top:10px;color:#506c82}.flag{font-size:14px;font-weight:700;letter-spacing:.05em;color:#056c6c}
+.label{display:inline-block;padding:3px 11px;margin-right:6px;border-radius:14px;background:#e4f4f2;color:#076363;font-size:14px;font-weight:700}
+.note{padding:15px 18px;margin-top:15px;background:#f1f7fc;border-radius:14px;font-size:15px}
+code,kbd{font-size:.94em;overflow-wrap:anywhere;font-family:Consolas,"Microsoft YaHei UI",monospace}kbd{background:#edf5f8;padding:1px 6px;border:1px solid #c2d6e0;border-radius:5px}
+footer{text-align:center;font-size:13px;color:#527186;padding-bottom:32px}.grid>div{min-width:0}
+@media(max-width:740px){main{margin:16px auto;padding:0 12px}.grid,.pair{grid-template-columns:1fr;gap:18px}header{gap:14px}header img{width:65px;height:65px}nav{font-size:14px;gap:10px 18px}h2{font-size:21px}}
+@media print{body{background:white;font-size:11pt}main{margin:0}nav{display:none}section,figure{break-inside:avoid}figure img{max-height:15cm;object-fit:contain}a{color:inherit}}
+</style>
+<main>
+<header><img src="{{icon}}" alt="围蓝围巾的小冰"><div><div class="flag">小冰桌宠　·　使用说明</div>
+<h1>陪你专注，也陪你歇一会儿</h1>
+<p>右键点小冰，选择「开始」就能专注 45 分钟。想换个时长，点旁边的「时长」。</p></div></header>
+<nav aria-label="跳到"><a href="#focus">专注计时</a><a href="#motion">动作工作室</a><a href="#setup">安装与升级</a><a href="#help">存档与常见问题</a></nav>
+<section class="pair" id="focus"><div>
+<p class="flag">01　专注计时</p>
+<h2>这一次，想专注多久？</h2>
+<p>打开<b>互动 → 时长</b>，点选 15、25、45、60 或 90 分钟，也可以直接填入 1 到 180 之间的整数。</p>
+<p><b>只保存时长</b>会记住下次的选择。点<b>开始专注</b>会记住时长并立即开始。「陪伴中心 → 科研」和「书桌」也能计时。</p>
+<p>计时中可以右键点小冰，选择<b>暂停</b>或<b>继续</b>。也可以从系统托盘的「专注计时」菜单操作。正常退出时会保存剩余时间，下次启动后点「继续」。</p>
+<div class="note"><b>怎样统计专注时间？</b><br>完成后才计入当天的分钟数。提前结束不计入。本次升级前已经完成的旧记录按每轮 25 分钟保留。</div>
+</div>
+<figure><img src="{{focus}}" alt="专注时长面板，默认 45 分钟，带预设和自定义输入"><figcaption>可调时长，也可以只保存，稍后再开始。</figcaption></figure>
+</section>
+<section id="motion">
+<p class="flag">02　动作工作室</p><h2>慢慢看小冰挥一次爪</h2>
+<p>右键点小冰，进入<b>陪伴中心 → 动作 → 动作工作室</b>。也可以从「试衣间」进入。选「挥爪」，把速度调到 0.25 倍，试试拖动进度条。</p>
+<figure><img src="{{studio}}" alt="动作工作室中两种穿搭同步挥爪，当前暂停在第 12 帧"><figcaption>图中为演示存档。选择 A、B 两套穿搭可以同步对比，预览不会自动换装。</figcaption></figure>
+<div class="grid" style="margin-top:20px">
+<div><h3>逐帧看动作</h3><p>119 个单独动作各有 30 个可停靠的画面。拖动后会暂停，点「上一帧」「下一帧」查看细节。进度条获得焦点时可按 <kbd>←</kbd> <kbd>→</kbd> 逐帧看，按 <kbd>空格</kbd> 播放或暂停。</p></div>
+<div><h3>看一整段连续动作</h3><p>切到「连续动作」，可以在 4 段组合动作里选择。各段保留原来的时长。关闭循环播放会停在末帧，点「重播」从头看。</p></div>
+</div>
+<div class="note">小冰举起双爪送信、读书、捧杯时，地面上只保留两只后爪。中间画面由经典原画、动作曲线和关节位置实时生成。走路时脚掌跟随步距，桌面会按刷新时间取样。转身、趴睡时仍会切换原画视角，部分饰品会随姿势收起。30 帧指每个动作的预览画面数，实际每秒显示多少帧还取决于设备与画质设置。</div>
+</section>
+<section id="setup">
+<p class="flag">03　安装与升级</p><h2>保留原来的小冰</h2>
+<div class="grid"><div><h3>已有小冰</h3><p>右键托盘图标，先在「存档与备份」里点「立即备份」。复制需要保留的聊天内容，等本轮专注结束，然后通过托盘退出旧版。</p>
+<p>运行 <code>小冰桌宠-离线升级.exe</code>，核对路径。支持的原版版本见本次升级助手的界面。点「确认升级」后会在原目录备份主程序并保留原文件名。完成后从原入口打开即可。</p></div>
+<div><h3>第一次使用</h3><p>把 <code>小冰桌宠-免安装版.zip</code> 解压到可以写入的独立文件夹。双击 <code>小冰桌宠.exe</code>，小冰就会出现在桌面上。不要在压缩包里直接运行。</p>
+<p>程序需要 Windows 和 .NET Framework 4.8。已有小冰时，另开一个空目录会显示全新的进度。请确认当前的安装路径。</p></div></div>
+<h3>以后怎样检查更新？</h3>
+<p>右键小冰的托盘图标，选择「检查更新」。从 10.6.2 开始，程序跟随 GitHub 上 <b>shanbing2001/xiaobing-desktop-pet</b> 的最新正式版。自动检查默认开启，可在托盘关闭。源码构建的文件校验值可能与正式包不同。自定义版本建议关闭自动检查，避免被官方更新覆盖。</p>
+<p>如果网络暂时不可用，保留当前版本即可。也可以点托盘里的「查看发布页」进入 GitHub，下载最新的离线升级包。不要手动运行更新清单或增量文件。</p>
+<div class="note"><b>升级窗口</b>　看到白底说明、原程序路径和「确认升级」后再操作。提示已是新版时可直接关闭，不需要重复升级。本地构建未使用商业代码签名。仅使用来源可信的文件。</div>
+</section>
+<section id="help"><p class="flag">04　存档与常见问题</p><h2>换个文件夹，记忆也跟着走</h2>
+<div class="grid"><div><h3>存档和设置在哪里？</h3>
+<p>从「存档与备份」打开存档目录。「小冰的记忆」保存陪伴进度，「本机设置」保存本机配置。移动时先退出，连同这两个文件夹一起移动。加密配置与本机 Windows 用户有关。</p>
+<h3>怎样恢复？</h3><p>在备份列表选择原来保存的记录，核对日期后再确认。恢复会切换现有进度，先给当前进度留一份备份。</p></div>
+<div><h3>怎样找回隐藏的小冰？</h3><p>请先看任务栏右下角的托盘，展开隐藏图标，单击小冰。若启用了全屏隐藏或定时休息，请在对应设置中检查。</p>
+<h3>怎样看动作更清楚？</h3><p>检查是否开启动画和细节，在动作工作室里降低播放速度。桌面上专注、免打扰和休息状态都会影响小冰主动做动作的时机。</p></div></div>
+</section>
+<section id="license"><p class="flag">05　非商业使用</p><h2>源码和素材使用许可</h2>
+<p>这是根据公开源码打包的版本。分享前请标明主要改动，保留来源和许可。</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit">{{license}}</pre></section>
+<footer>小冰桌宠　·　程序版本 10.6.2　·　本页可离线打开</footer>
+</main>
+</html>
